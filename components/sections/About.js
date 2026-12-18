@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import styles from './About.module.css';
 
 export default function About() {
@@ -36,6 +37,19 @@ export default function About() {
           <li>Reliable</li>
           <li>Appalachian-Rooted</li>
         </ul>
+        <div className={styles.credential}>
+          <Image
+            src="/images/nsls-badge.png"
+            alt="The National Society of Leadership and Success certificate badge, FOL 101-1"
+            width={96}
+            height={96}
+          />
+          <p>
+            <b>Leadership certificate</b>
+            The National Society of Leadership and Success, certificate FOL
+            101-1.
+          </p>
+        </div>
       </div>
     </section>
   );

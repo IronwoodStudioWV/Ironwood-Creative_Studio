@@ -186,6 +186,8 @@ export default function PortfolioPage() {
             <div className={styles.jump}>
               <a href="#appalachian-timber">Appalachian Timber Co.</a>
               <a href="#redtail-outfitters">Redtail Outfitters</a>
+              <a href="#dirt-track-wrap">Dirt track car wrap</a>
+              <a href="#process-books">Process books</a>
               <a href="#selected-work">Selected work</a>
               <a href="#process">How I work</a>
               <a href="#contact">Contact</a>
@@ -453,6 +455,57 @@ export default function PortfolioPage() {
                 maxWidth={1024}
                 caption="Basecamp sign · Rack card · Guide shirt · Vehicle graphics · Gear tag · Pocket river guide."
               />
+            </div>
+          </div>
+        </section>
+
+        {/* Dirt track wrap teaser */}
+        <section id="dirt-track-wrap" className={`${styles.section} ${styles.alt}`}>
+          <div className={styles.container}>
+            <p className={styles.kicker}>Concept · Vehicle graphics</p>
+            <h2>Dirt Track Race Car Wrap &amp; Helmet</h2>
+            <p className={styles.note}>
+              A black, orange, and purple livery shown from four angles, with a
+              matching helmet. Sponsor names are placeholders.
+            </p>
+            <Shot
+              src="/images/dirt-track/wrap-front-quarter.jpg"
+              alt="Dirt track race car with a black, orange, and purple wrap of lightning bolts, heartbeat lines, and chevron stripes"
+              width={1600}
+              height={893}
+              maxWidth={900}
+            />
+            <p className={styles.range}>
+              <Link href="/dirt-track-car-wrap">See all four views and the helmet →</Link>
+            </p>
+          </div>
+        </section>
+
+        {/* Process books */}
+        <section id="process-books" className={styles.section}>
+          <div className={styles.container}>
+            <p className={styles.kicker}>School work · Design thinking</p>
+            <h2>Process books</h2>
+            <p className={styles.note}>
+              Two process books from GRA 280: Design Thinking for Graphic
+              Designers at SNHU. Each documents the empathize, ideate, define,
+              and test phases for a fictional restaurant client.
+            </p>
+            <div className={styles.two}>
+              <article>
+                <h3>Focus 05 · Manhattan SoHo restaurant</h3>
+                <p className={styles.body}>Audience research on Millennials in SoHo, plus mood board, mind map, mock-ups, and iterations for a restaurant campaign.</p>
+                <p className={styles.range}>
+                  <a href="/process-books/gra-280-process-book-focus-05.pdf" target="_blank" rel="noopener noreferrer">Open the process book (PDF) →</a>
+                </p>
+              </article>
+              <article>
+                <h3>College Pizza · campus ad</h3>
+                <p className={styles.body}>Audience research on students ages 18 to 24, plus mood board, mind map, mock-ups, and iterations for a budget-minded pizza ad.</p>
+                <p className={styles.range}>
+                  <a href="/process-books/module-7-process-book-college-pizza.pdf" target="_blank" rel="noopener noreferrer">Open the process book (PDF) →</a>
+                </p>
+              </article>
             </div>
           </div>
         </section>
