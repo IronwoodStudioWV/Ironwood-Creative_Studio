@@ -160,6 +160,17 @@ export const collections = [
         buyUrl: '',
         wide: true,
       },
+      {
+        id: 'olive-tee',
+        name: 'Olive Tee',
+        type: 'T-shirt',
+        wide: true,
+        image: '/images/olive-sprout.jpg',
+        alt: 'Olive, an old, mushy Brussels sprout in a fedora with a cane, standing in a rainy alley under a streetlight',
+        blurb: 'Olive, the old sprout who runs the Brusselsprout Gang. Fedora, cane, and zero patience.',
+        price: '',
+        buyUrl: '',
+      },
     ],
   },
   {

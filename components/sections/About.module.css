@@ -49,6 +49,33 @@
   padding: 0.5rem 1rem;
 }
 
+.credential {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--light-gray);
+}
+
+.credential img {
+  width: 96px;
+  height: 96px;
+  flex: none;
+}
+
+.credential p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.credential b {
+  display: block;
+  color: var(--charcoal);
+  margin-bottom: 0.15rem;
+}
+
 @media (max-width: 600px) {
   .about {
     padding: 4rem 1.25rem;

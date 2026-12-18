@@ -42,10 +42,41 @@ const creatures = [
     text: 'A flying bomb riding itself like a vehicle, cigar lit. Rat-rod and lowbrow style for brands that want attitude — skate shops, taprooms, garages.',
   },
   {
+    src: '/images/characters/gibblet-intro.jpg',
+    alt: 'Gibblet, a clay-style turkey in a blue star singlet, glitter cape and gold championship belt, arms raised in a wrestling ring while a ring announcer and crowd cheer',
+    name: 'Gibblet',
+    text: 'A wrestling turkey in a star singlet, a glitter cape, and a championship belt, soaking up a crowd that is chanting his name. Clay-style character art: chunky, tactile, and a little ridiculous.',
+  },
+  {
+    src: '/images/characters/rattitat-ropes.jpg',
+    alt: 'Rattitat, a raccoon wrestler in a star-spangled blue cape and red trunks, balancing on the ring ropes with one taped fist raised',
+    name: 'Rattitat',
+    text: 'A wrestling raccoon in a star-spangled cape, taped fists, and a championship belt of his own, working the top rope.',
+  },
+  {
+    src: '/images/characters/gibblet-corner.jpg',
+    alt: 'Gibblet slumped on a folding chair in his corner of the ring, hands taped, with a water bottle and bucket on the canvas',
+    name: 'Gibblet, between rounds',
+    text: 'Same turkey, different mood: tired, taped up, and sitting on a folding chair in his corner instead of celebrating.',
+  },
+  {
+    src: '/images/characters/rattitat-corner.jpg',
+    alt: 'Rattitat slumped on a folding chair in his corner of the ring, hands taped, blue knee pads scuffed',
+    name: 'Rattitat, between rounds',
+    text: 'The raccoon in the same corner on the same folding chair, banged up and catching his breath. Matching scenes tie the two wrestlers together.',
+  },
+  {
     src: '/images/bad-apple-tee.png',
     alt: 'Bad Apple graphic t-shirt mockup',
     name: 'Bad Apple, on merch',
     text: 'The character line lives on shirts, stickers, and prints. Ironwood designs the face — then puts it on everything.',
+  },
+  {
+    src: '/images/characters/josh-rattitat-gibblet.jpg',
+    alt: 'Josh, dressed as a referee, writes at a desk with a laptop while Rattitat the raccoon and Gibblet the turkey hang out in a run-down apartment gym with a CLAW-SLAM wrestling poster on the wall',
+    name: 'The ref and the roster',
+    text: 'Josh, as the ref, doing paperwork at his desk while Rattitat and Gibblet take over the apartment. The whole cast in one frame.',
+    wide: true,
   },
 ];
 
@@ -81,14 +112,14 @@ export default function Creatures() {
         </Link>
         <div className={styles.grid}>
           {creatures.map((c) => (
-            <article key={c.name} className={styles.card}>
+            <article key={c.name} className={`${styles.card} ${c.wide ? styles.wide : ''}`}>
               <div className={styles.frame}>
                 <Image
                   src={c.src}
                   alt={c.alt}
-                  width={600}
-                  height={600}
-                  style={{ objectFit: 'contain' }}
+                  width={c.wide ? 1000 : 600}
+                  height={c.wide ? 563 : 600}
+                  style={c.wide ? { objectFit: 'contain', width: '100%', height: 'auto' } : { objectFit: 'contain' }}
                 />
               </div>
               <h3>{c.name}</h3>
