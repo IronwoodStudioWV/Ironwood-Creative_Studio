@@ -17,6 +17,16 @@ export default function Footer() {
             <p className={styles.name}>Ironwood Creative Studio</p>
             <p className={styles.tag}>Forged in the Mountains. Made to Last.</p>
             <p className={styles.tag}>Hand-sketched. AI-assisted. Human-finished.</p>
+            <p className={styles.tag}>
+              <a
+                className={styles.storeLink}
+                href="https://ironwoodcreativestudio.myshopify.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Shop Norse posters
+              </a>
+            </p>
           </div>
         </div>
         <p className={styles.copy}>

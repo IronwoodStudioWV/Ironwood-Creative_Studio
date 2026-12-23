@@ -75,6 +75,36 @@
   line-height: 1.6;
 }
 
+/* Link to the Norse poster store on Shopify */
+.posters {
+  background: var(--charcoal);
+  color: var(--cream);
+  padding: 3.5rem 0;
+}
+
+.posters .kicker {
+  color: #d9a066;
+}
+
+.posters h2 {
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  color: var(--cream);
+  margin-bottom: 0.5rem;
+}
+
+.posterLink {
+  display: inline-block;
+  background: var(--cream);
+  color: var(--charcoal);
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  border-radius: 4px;
+}
+
+.posterLink:hover {
+  background: #d9a066;
+}
+
 /* Bad Apple collection: matches the show page's teal look */
 .apple {
   background: radial-gradient(circle at 50% -10%, #2a6475 0%, #174252 40%, #0d2530 100%);

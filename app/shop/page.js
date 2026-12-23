@@ -5,6 +5,8 @@ import { collections } from './products';
 import ProductArt from './ProductArt';
 import styles from './page.module.css';
 
+const POSTER_STORE_URL = 'https://ironwoodcreativestudio.myshopify.com';
+
 const TITLE = 'Shop — Bad Apple & Ironwood Merch | Ironwood Creative Studio';
 const DESCRIPTION =
   'Merch from Apple of My Eye (Bad Apple mugs, tees, hoodies, stickers, posters) and Ironwood Creative Studio apparel.';
@@ -63,18 +65,38 @@ export default function ShopPage() {
             <p className={styles.kicker}>The shop</p>
             <h1>Merch</h1>
             <p className={styles.lede}>
-              Two collections: characters from my animated series{' '}
+              Norse wall posters, plus two merch collections: characters from my animated series{' '}
               <Link href="/apple-of-my-eye">Apple of My Eye</Link> and apparel from
               Ironwood Creative Studio. Items are printed and shipped on demand by
               a print partner, so nothing sits in a garage.
             </p>
             <div className={styles.jump}>
+              <a href="#norse-posters">Norse Posters</a>
               {collections.map((c) => (
                 <a key={c.id} href={`#${c.id}`}>
                   {c.title}
                 </a>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section id="norse-posters" className={styles.posters}>
+          <div className={styles.container}>
+            <p className={styles.kicker}>Available now</p>
+            <h2>Norse Posters</h2>
+            <p className={styles.blurb}>
+              Original wall posters of longships, shield walls, runes and the
+              Nine Worlds, printed to order in four sizes from $29.99.
+            </p>
+            <a
+              className={styles.posterLink}
+              href={POSTER_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Shop Norse posters
+            </a>
           </div>
         </section>
 
