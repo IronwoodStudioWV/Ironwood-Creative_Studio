@@ -5,11 +5,19 @@ import { collections } from './products';
 import ProductArt from './ProductArt';
 import styles from './page.module.css';
 
-const POSTER_STORE_URL = 'https://ironwoodcreativestudio.myshopify.com';
+const STORE_URL = 'https://ironwoodcreativestudio.myshopify.com';
 
-const TITLE = 'Shop — Bad Apple & Ironwood Merch | Ironwood Creative Studio';
+const norseSets = [
+  { label: 'The Saga Series', href: `${STORE_URL}/collections/the-saga-series` },
+  { label: 'The Nine Worlds', href: `${STORE_URL}/collections/the-nine-worlds` },
+  { label: 'Norse Originals', href: `${STORE_URL}/collections/norse-originals` },
+];
+
+const themeClass = { apple: styles.apple, ironwood: styles.ironwood, travel: styles.travel };
+
+const TITLE = 'Shop: Tees, Hoodies & Wall Posters | Ironwood Creative Studio';
 const DESCRIPTION =
-  'Merch from Apple of My Eye (Bad Apple mugs, tees, hoodies, stickers, posters) and Ironwood Creative Studio apparel.';
+  'Apple of My Eye tees and hoodies, Ironwood apparel, vintage-style travel posters and Norse wall posters. Printed to order.';
 
 export const metadata = {
   metadataBase: new URL('https://ironwoodcreativestudio.shop'),
@@ -65,38 +73,21 @@ export default function ShopPage() {
             <p className={styles.kicker}>The shop</p>
             <h1>Merch</h1>
             <p className={styles.lede}>
-              Norse wall posters, plus two merch collections: characters from my animated series{' '}
-              <Link href="/apple-of-my-eye">Apple of My Eye</Link> and apparel from
-              Ironwood Creative Studio. Items are printed and shipped on demand by
-              a print partner, so nothing sits in a garage.
+              Tees and hoodies from my animated series{' '}
+              <Link href="/apple-of-my-eye">Apple of My Eye</Link>, Ironwood
+              apparel, travel posters and Norse wall posters. Everything is
+              printed to order by a print partner, so nothing sits in a garage.
+              The Buy button takes you to my store on Shopify to pick a size
+              and check out.
             </p>
             <div className={styles.jump}>
-              <a href="#norse-posters">Norse Posters</a>
               {collections.map((c) => (
                 <a key={c.id} href={`#${c.id}`}>
                   {c.title}
                 </a>
               ))}
+              <a href="#norse-posters">Norse Posters</a>
             </div>
-          </div>
-        </section>
-
-        <section id="norse-posters" className={styles.posters}>
-          <div className={styles.container}>
-            <p className={styles.kicker}>Available now</p>
-            <h2>Norse Posters</h2>
-            <p className={styles.blurb}>
-              Original wall posters of longships, shield walls, runes and the
-              Nine Worlds, printed to order in four sizes from $29.99.
-            </p>
-            <a
-              className={styles.posterLink}
-              href={POSTER_STORE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Shop Norse posters
-            </a>
           </div>
         </section>
 
@@ -104,7 +95,7 @@ export default function ShopPage() {
           <section
             key={c.id}
             id={c.id}
-            className={`${styles.collection} ${c.theme === 'apple' ? styles.apple : styles.ironwood}`}
+            className={`${styles.collection} ${themeClass[c.theme]}`}
           >
             <div className={styles.container}>
               <p className={styles.kicker}>{c.kicker}</p>
@@ -124,6 +115,30 @@ export default function ShopPage() {
             </div>
           </section>
         ))}
+
+        <section id="norse-posters" className={styles.posters}>
+          <div className={styles.container}>
+            <p className={styles.kicker}>Available now</p>
+            <h2>Norse Posters</h2>
+            <p className={styles.blurb}>
+              Original wall posters of longships, shield walls, runes and the
+              Nine Worlds, printed to order in four sizes from $29.99.
+            </p>
+            <div className={styles.posterLinks}>
+              {norseSets.map((s) => (
+                <a
+                  key={s.href}
+                  className={styles.posterLink}
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {s.label}
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
 
         <section className={styles.outro}>
           <div className={styles.container}>

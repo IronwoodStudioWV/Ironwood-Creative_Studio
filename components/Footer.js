@@ -24,7 +24,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Shop Norse posters
+                Visit the store
               </a>
             </p>
           </div>

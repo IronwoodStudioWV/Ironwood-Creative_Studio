@@ -5,6 +5,7 @@ import Contact from '../components/sections/Contact';
 import Creatures from '../components/sections/Creatures';
 import Hero from '../components/sections/Hero';
 import SelectedWork from '../components/sections/SelectedWork';
+import ShopFeature from '../components/sections/ShopFeature';
 import Services from '../components/sections/Services';
 
 export default function Home() {
@@ -14,6 +15,7 @@ export default function Home() {
       <main>
         <Hero />
         <SelectedWork />
+        <ShopFeature />
         <Services />
         <Creatures />
         <About />

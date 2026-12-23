@@ -75,7 +75,7 @@
   line-height: 1.6;
 }
 
-/* Link to the Norse poster store on Shopify */
+/* Links to the Norse poster sets on Shopify */
 .posters {
   background: var(--charcoal);
   color: var(--cream);
@@ -90,6 +90,12 @@
   font-size: clamp(1.8rem, 5vw, 2.6rem);
   color: var(--cream);
   margin-bottom: 0.5rem;
+}
+
+.posterLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }
 
 .posterLink {
@@ -160,6 +166,29 @@
 }
 
 .ironwood .soon {
+  color: var(--bronze);
+}
+
+/* Travel posters: warm paper background */
+.travel {
+  background: var(--light-gray);
+}
+
+.travel .card {
+  background: #fff;
+  border-color: var(--tan);
+}
+
+.travel .art {
+  background: #fff;
+}
+
+.travel .buy {
+  background: var(--bronze);
+  color: var(--cream);
+}
+
+.travel .soon {
   color: var(--bronze);
 }
 
