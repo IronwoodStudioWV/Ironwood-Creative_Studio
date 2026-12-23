@@ -42,8 +42,6 @@ const socials = [{ label: 'Instagram', href: 'https://www.instagram.com/ironwood
 const episodes = [
   { num: 'Pilot', title: 'The Apple Doesn’t Fall Far', status: 'Watch now', blurb: 'The rotten family meets the five-fingered shadow.' },
   { num: 'Episode 1', title: 'The Five-Finger Death Pull', status: 'Sat Nov 28 · 12:08 AM', blurb: 'The giant hand reaches in. Pip, a cat, and a drain are involved.' },
-  { num: 'Episode 2', title: 'Sub-Zero Heroes', status: 'Coming soon', blurb: 'More chaos from the back of the fridge.' },
-  { num: 'Episode 3', title: 'Door Rack High Society', status: 'Coming soon', blurb: 'The door rack standoff.' },
 ];
 
 const cast = [
